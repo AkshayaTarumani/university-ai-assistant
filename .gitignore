@@ -1,0 +1,22 @@
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+# Local AI models
+*.gguf
+
+# Generated RAG files
+data/extracted_text.txt
+data/chunks.txt
+data/embeddings.pkl
+data/university.index
+data/chunks_metadata.pkl
+
+# IDE files
+.vscode/
+.sf/
